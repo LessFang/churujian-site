@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>出入间 · 隐私政策</title>
-<meta name="description" content="出入间隐私政策：所有数据存储在您的设备本地（SQLite），我们不上传、不收集、不追踪、不出售您的任何信息。">
+<meta name="description" content="出入间隐私政策：所有数据只存储在您的设备本地，不上传、不收集、不追踪、不出售；仅按需申请相机、相册、可选本地提醒与文件访问权限。">
 <meta name="theme-color" content="#30cf79">
 <meta name="author" content="FangFang Deng">
 <meta name="robots" content="index, follow">
@@ -765,54 +765,70 @@ code {
       <div class="policy">
         <span class="kicker" data-i18n="p.kicker">法律条款</span>
         <h1 class="section-title" style="font-size:clamp(26px,3.4vw,34px)" data-i18n="p.title">出入间 · 隐私政策</h1>
-        <p class="meta" data-i18n="p.updated">最后更新：2026年7月</p>
+        <p class="meta" data-i18n="p.updated">最后更新：2026年12月18日</p>
         <p class="meta" data-i18n="p.prevail" style="margin-top:4px"></p>
 
         <div data-i18n="p.body">
-          <h2>概述</h2>
-          <p>「出入间」尊重并保护您的隐私。本政策说明我们如何处理您的信息。</p>
+<h2>概述</h2>
+          <p>「出入间」尊重并保护您的隐私。本政策说明我们如何处理您的信息，以及您对数据的掌控方式。</p>
 
           <h2>数据存储</h2>
           <p><strong>所有数据存储在您的设备本地</strong>（SQLite 数据库），我们不会上传您的任何数据到云端服务器。</p>
           <ul>
-            <li>物品信息、照片、决策历史等所有数据仅存在于您的手机</li>
-            <li>卸载应用后数据将永久删除</li>
-            <li>我们无法访问、查看或恢复您的数据</li>
+            <li>物品信息、照片、标签、备注与决策历史等仅保存在您的手机本机（照片存放在 App 的本地目录）</li>
+            <li>本 App 无需注册账号，也不包含将数据上传给开发者的功能</li>
+            <li>卸载 App 后，设备上的本地数据（含 App 本地目录中的照片）将一并删除；您此前自行导出并保存到其他位置的备份文件不会随 App 卸载而删除，仍由您自行保管</li>
+            <li>我们无法访问、查看或恢复您设备上的数据</li>
           </ul>
 
           <h2>数据收集</h2>
           <p>我们<strong>不收集、不追踪、不出售</strong>您的任何个人信息。</p>
           <ul>
-            <li>不收集用户行为数据</li>
-            <li>不使用任何第三方分析工具</li>
+            <li>不收集用户行为数据，也不需要您提供姓名、邮箱、手机号等身份信息</li>
+            <li>不使用任何第三方分析、广告或统计工具，不包含广告标识符（IDFA）</li>
             <li>不进行用户画像分析</li>
           </ul>
 
           <h2>权限说明</h2>
-          <p>我们仅申请必要的权限用于核心功能：</p>
+          <p>我们仅在您主动使用相关功能时请求必要权限，您可以随时在系统设置（iOS：「设置 → 出入间」）中关闭；拒绝或关闭某项权限只影响对应功能，其余功能仍可使用。</p>
           <ul>
-            <li><strong>相册权限</strong>：用于添加物品照片</li>
-            <li><strong>相机权限</strong>：用于拍摄物品照片</li>
+            <li><strong>相机</strong>：用于拍摄物品照片</li>
+            <li><strong>相册读取</strong>：用于从相册选择物品照片（仅访问您主动选择的内容）</li>
+            <li><strong>相册写入</strong>：仅在您主动保存物品分享海报时，将生成的海报图片写入相册</li>
+            <li><strong>通知</strong>：仅用于可选的「轻声提醒」本地通知（默认关闭，详见下方「通知」）</li>
+            <li><strong>文件与文档</strong>：在进行备份与恢复时，通过系统文件保存/选择面板，仅在您选定位置或文件后读写相应的 JSON 备份文件；iOS 下可通过「文件」App 访问 App 文档目录中的备份文件。App 不会扫描或上传您的其他文件</li>
           </ul>
-          <p>所有权限仅在您主动使用相关功能时请求，您可以随时在系统设置中关闭。</p>
 
+          <h2>支付安全</h2>
+          <p>本 App 通过 App Store 提供（付费下载，价格以 App Store 页面为准），相关支付与下载交易由 Apple 处理，我们不接触、不存储您的支付信息。App 内没有账号体系，也没有内购、订阅或广告。</p>
 
           <h2>通知</h2>
-          <p>我们不会发送打扰性通知。所有提醒均可在应用内关闭。</p>
+          <p>「轻声提醒」是一项<strong>可选的本地通知</strong>，默认关闭。</p>
+          <ul>
+            <li>只有在您于 App 内主动开启后，App 才会请求系统通知权限，并在本机为未来最多 7 天安排每天约 9:00 的一条摘要提醒（哪些物品可以重新想想、哪些物品临期）</li>
+            <li>提醒内容完全在您的设备本地生成与触发，不上传任何数据，不涉及远程推送、营销、广告或推广通知</li>
+            <li>您可以随时在 App 内关闭「轻声提醒」，关闭后会取消已安排的本地提醒；也可以在系统设置中关闭通知权限。关闭或拒绝通知不影响其他功能</li>
+          </ul>
 
-          <h2>数据导出</h2>
-          <p>您可以在应用内导出所有数据为 JSON 文件，完全掌控您的数据。</p>
+          <h2>数据导出与备份</h2>
+          <p>您可以在 App 内「备份与恢复」（位于首页左上角菜单）自行备份与恢复数据：</p>
+          <ul>
+            <li><strong>备份到本机</strong>：将全部记录生成一份明文 JSON 文件，包含物品信息与决策历史，不包含照片图片数据（照片仍保存在本机 App 目录）。iOS 会调起系统面板供您保存到「文件」、iCloud Drive 或您选择的位置；Android 会通过系统保存位置选择器供您选择保存位置</li>
+            <li><strong>从备份恢复</strong>：由您通过系统文件选择面板选择之前导出的 JSON 文件。恢复会替换当前设备上的全部记录，执行前 App 会二次确认，并先在本地自动备份当前数据；重装或换机后恢复，照片不会随备份还原</li>
+            <li>备份文件只保存在您选择的位置，开发者不会收到或访问。若您通过系统面板将备份保存到 iCloud Drive、第三方云盘或其他 App，相关存储与处理受该服务自身的隐私政策约束</li>
+            <li>备份文件为明文 JSON，可能包含您记录的价格、备注等内容，请自行妥善保管</li>
+          </ul>
 
           <h2>联系我们</h2>
           <p>如有任何隐私相关问题，请联系：</p>
           <ul>
             <li>邮箱：280255027@qq.com</li>
-            <li>开发者：FangFang Deng</li>
+            <li>开发者：邓芳芳</li>
           </ul>
 
           <h2>政策更新</h2>
-          <p>如有重大变更，我们会在应用内通知您。继续使用即表示接受更新后的政策。</p>
-        </div>
+          <p>如有变更，我们会更新本页面的「最后更新」日期并在官网公布；最新版本也可通过 App 内「帮助与反馈 → 隐私政策」查看。继续使用本 App 即表示您接受更新后的政策。</p>
+        
 
         <p style="margin-top:40px">
           <a class="btn btn--ghost btn--sm" href="support.html" data-i18n="p.back">← 返回技术支持</a>
@@ -842,10 +858,10 @@ window.PAGE_I18N = {
     'nav.support': '技术支持',
     'p.kicker': '法律条款',
     'p.title': '出入间 · 隐私政策',
-    'p.updated': '最后更新：2026年7月',
+    'p.updated': '最后更新：2026年12月18日',
     'p.prevail': '',
     'p.back': '← 返回技术支持',
-    'p.body': '<h2>概述</h2><p>「出入间」尊重并保护您的隐私。本政策说明我们如何处理您的信息。</p><h2>数据存储</h2><p><strong>所有数据存储在您的设备本地</strong>（SQLite 数据库），我们不会上传您的任何数据到云端服务器。</p><ul><li>物品信息、照片、决策历史等所有数据仅存在于您的手机</li><li>卸载应用后数据将永久删除</li><li>我们无法访问、查看或恢复您的数据</li></ul><h2>数据收集</h2><p>我们<strong>不收集、不追踪、不出售</strong>您的任何个人信息。</p><ul><li>不收集用户行为数据</li><li>不使用任何第三方分析工具</li><li>不进行用户画像分析</li></ul><h2>权限说明</h2><p>我们仅申请必要的权限用于核心功能：</p><ul><li><strong>相册权限</strong>：用于添加物品照片</li><li><strong>相机权限</strong>：用于拍摄物品照片</li></ul><p>所有权限仅在您主动使用相关功能时请求，您可以随时在系统设置中关闭。</p><h2>通知</h2><p>我们不会发送打扰性通知。所有提醒均可在应用内关闭。</p><h2>数据导出</h2><p>您可以在应用内导出所有数据为 JSON 文件，完全掌控您的数据。</p><h2>联系我们</h2><p>如有任何隐私相关问题，请联系：</p><ul><li>邮箱：280255027@qq.com</li><li>开发者：FangFang Deng</li></ul><h2>政策更新</h2><p>如有重大变更，我们会在应用内通知您。继续使用即表示接受更新后的政策。</p>',
+    'p.body': '<h2>概述</h2><p>「出入间」尊重并保护您的隐私。本政策说明我们如何处理您的信息，以及您对数据的掌控方式。</p><h2>数据存储</h2><p><strong>所有数据存储在您的设备本地</strong>（SQLite 数据库），我们不会上传您的任何数据到云端服务器。</p><ul><li>物品信息、照片、标签、备注与决策历史等仅保存在您的手机本机（照片存放在 App 的本地目录）</li><li>本 App 无需注册账号，也不包含将数据上传给开发者的功能</li><li>卸载 App 后，设备上的本地数据（含 App 本地目录中的照片）将一并删除；您此前自行导出并保存到其他位置的备份文件不会随 App 卸载而删除，仍由您自行保管</li><li>我们无法访问、查看或恢复您设备上的数据</li></ul><h2>数据收集</h2><p>我们<strong>不收集、不追踪、不出售</strong>您的任何个人信息。</p><ul><li>不收集用户行为数据，也不需要您提供姓名、邮箱、手机号等身份信息</li><li>不使用任何第三方分析、广告或统计工具，不包含广告标识符（IDFA）</li><li>不进行用户画像分析</li></ul><h2>权限说明</h2><p>我们仅在您主动使用相关功能时请求必要权限，您可以随时在系统设置（iOS：「设置 → 出入间」）中关闭；拒绝或关闭某项权限只影响对应功能，其余功能仍可使用。</p><ul><li><strong>相机</strong>：用于拍摄物品照片</li><li><strong>相册读取</strong>：用于从相册选择物品照片（仅访问您主动选择的内容）</li><li><strong>相册写入</strong>：仅在您主动保存物品分享海报时，将生成的海报图片写入相册</li><li><strong>通知</strong>：仅用于可选的「轻声提醒」本地通知（默认关闭，详见下方「通知」）</li><li><strong>文件与文档</strong>：在进行备份与恢复时，通过系统文件保存/选择面板，仅在您选定位置或文件后读写相应的 JSON 备份文件；iOS 下可通过「文件」App 访问 App 文档目录中的备份文件。App 不会扫描或上传您的其他文件</li></ul><h2>支付安全</h2><p>本 App 通过 App Store 提供（付费下载，价格以 App Store 页面为准），相关支付与下载交易由 Apple 处理，我们不接触、不存储您的支付信息。App 内没有账号体系，也没有内购、订阅或广告。</p><h2>通知</h2><p>「轻声提醒」是一项<strong>可选的本地通知</strong>，默认关闭。</p><ul><li>只有在您于 App 内主动开启后，App 才会请求系统通知权限，并在本机为未来最多 7 天安排每天约 9:00 的一条摘要提醒（哪些物品可以重新想想、哪些物品临期）</li><li>提醒内容完全在您的设备本地生成与触发，不上传任何数据，不涉及远程推送、营销、广告或推广通知</li><li>您可以随时在 App 内关闭「轻声提醒」，关闭后会取消已安排的本地提醒；也可以在系统设置中关闭通知权限。关闭或拒绝通知不影响其他功能</li></ul><h2>数据导出与备份</h2><p>您可以在 App 内「备份与恢复」（位于首页左上角菜单）自行备份与恢复数据：</p><ul><li><strong>备份到本机</strong>：将全部记录生成一份明文 JSON 文件，包含物品信息与决策历史，不包含照片图片数据（照片仍保存在本机 App 目录）。iOS 会调起系统面板供您保存到「文件」、iCloud Drive 或您选择的位置；Android 会通过系统保存位置选择器供您选择保存位置</li><li><strong>从备份恢复</strong>：由您通过系统文件选择面板选择之前导出的 JSON 文件。恢复会替换当前设备上的全部记录，执行前 App 会二次确认，并先在本地自动备份当前数据；重装或换机后恢复，照片不会随备份还原</li><li>备份文件只保存在您选择的位置，开发者不会收到或访问。若您通过系统面板将备份保存到 iCloud Drive、第三方云盘或其他 App，相关存储与处理受该服务自身的隐私政策约束</li><li>备份文件为明文 JSON，可能包含您记录的价格、备注等内容，请自行妥善保管</li></ul><h2>联系我们</h2><p>如有任何隐私相关问题，请联系：</p><ul><li>邮箱：280255027@qq.com</li><li>开发者：邓芳芳</li></ul><h2>政策更新</h2><p>如有变更，我们会更新本页面的「最后更新」日期并在官网公布；最新版本也可通过 App 内「帮助与反馈 → 隐私政策」查看。继续使用本 App 即表示您接受更新后的政策。</p>',
     'footer.brand': '出入间',
     'footer.rights': '保留所有权利',
     'footer.made': '开发者：FangFang Deng · 单机离线版'
@@ -860,10 +876,10 @@ window.PAGE_I18N = {
     'nav.support': 'Support',
     'p.kicker': 'Legal',
     'p.title': 'Belong · Privacy Policy',
-    'p.updated': 'Last updated: July 2026',
+    'p.updated': 'Last updated: December 18, 2026',
     'p.prevail': 'This is a courtesy translation. In case of any discrepancy, the Chinese version prevails.',
     'p.back': '← Back to support',
-    'p.body': '<h2>Overview</h2><p>Belong respects and protects your privacy. This policy explains how we handle your information.</p><h2>Data storage</h2><p><strong>All data is stored locally on your device</strong> (an SQLite database). We never upload any of your data to a cloud server.</p><ul><li>Item details, photos and decision history exist only on your phone</li><li>Uninstalling the app permanently deletes your data</li><li>We cannot access, view or recover your data</li></ul><h2>Data collection</h2><p>We <strong>do not collect, track or sell</strong> any of your personal information.</p><ul><li>No behavioural data is collected</li><li>No third-party analytics tools are used</li><li>No user profiling of any kind</li></ul><h2>Permissions</h2><p>We request only the permissions needed for core features:</p><ul><li><strong>Photo library</strong> — to add a photo to an item</li><li><strong>Camera</strong> — to take a photo of an item</li></ul><p>Permissions are requested only when you actively use the related feature, and you can turn them off at any time in system settings.</p><h2>Notifications</h2><p>We do not send intrusive notifications. Every reminder can be turned off inside the app.</p><h2>Data export</h2><p>You can export all of your data as a JSON file inside the app — your data stays entirely in your hands.</p><h2>Contact us</h2><p>For any privacy-related question, please contact:</p><ul><li>Email: 280255027@qq.com</li><li>Developer: FangFang Deng</li></ul><h2>Policy updates</h2><p>If there are significant changes, we will notify you inside the app. Continued use means you accept the updated policy.</p>',
+    'p.body': '<h2>Overview</h2><p>Belong respects and protects your privacy. This policy explains how we handle your information and how you stay in control of your data.</p><h2>Data storage</h2><p><strong>All data is stored locally on your device</strong> (an SQLite database). We never upload any of your data to a cloud server.</p><ul><li>Item details, photos, tags, notes and decision history are kept only on your phone (photos are stored in the app\'s local directory)</li><li>The app requires no account and has no feature that uploads data to the developer</li><li>Uninstalling the app deletes the local data on your device, including photos in the app\'s local directory. Backup files you exported earlier and saved elsewhere are not deleted with the app and remain under your own care</li><li>We cannot access, view or recover data on your device</li></ul><h2>Data collection</h2><p>We <strong>do not collect, track or sell</strong> any of your personal information.</p><ul><li>No behavioural data is collected, and we do not ask for your name, email, phone number or other identity information</li><li>No third-party analytics, advertising or statistics tools are used, and the app contains no advertising identifier (IDFA)</li><li>No user profiling of any kind</li></ul><h2>Permissions</h2><p>We request permissions only when you actively use the related feature. You can turn them off at any time in system settings (on iOS: Settings → Belong). Turning down or revoking a permission affects only that feature; everything else keeps working.</p><ul><li><strong>Camera</strong> — to take photos of items</li><li><strong>Photo library (read)</strong> — to choose an item photo from your library (only the content you select)</li><li><strong>Photo library (add)</strong> — only when you save a share poster, the generated poster image is written to your photo library</li><li><strong>Notifications</strong> — only for the optional local "Gentle Reminder" (off by default; see Notifications below)</li><li><strong>Files and documents</strong> — for backup and restore, the app reads or writes the relevant JSON backup file through the system save/open panel only at the location or file you choose. On iOS, backup files in the app\'s Documents directory can be accessed through the Files app. The app does not scan or upload your other files</li></ul><h2>Payment security</h2><p>The app is distributed through the App Store (paid download; the price shown on the App Store page applies). Payment and download transactions are handled by Apple; we never see or store your payment details. There is no account system, and no in-app purchases, subscriptions or ads.</p><h2>Notifications</h2><p>"Gentle Reminder" is an <strong>optional local notification</strong> feature, off by default.</p><ul><li>Only after you turn it on in the app will it ask for system notification permission and schedule, on this device, at most 7 days ahead, one daily digest at around 9:00 (what you could rethink and what is nearing expiry)</li><li>Reminder content is generated and delivered entirely on your device. Nothing is uploaded, and there are no remote, marketing, advertising or promotional push notifications</li><li>You can turn off "Gentle Reminder" at any time in the app, which cancels scheduled local reminders, or turn off notification permission in system settings. Turning off or declining notifications does not affect other features</li></ul><h2>Data export and backup</h2><p>Inside the app, "Backup &amp; Restore" (in the menu at the top left of the Home screen) lets you back up and restore your data yourself:</p><ul><li><strong>Back up to this device</strong>: creates a plain-text JSON file of all records, including item details and decision history but no photo image data (photos remain in the app\'s local directory). On iOS, the system panel lets you save it to Files, iCloud Drive or a location you choose; on Android, the system save-location picker lets you choose where to save</li><li><strong>Restore from backup</strong>: you pick a previously exported JSON file through the system file picker. Restoring replaces all current records on the device; the app asks for confirmation first and automatically backs up the current data locally before restoring. Photos are not included in the backup and will not be restored after reinstalling or switching phones</li><li>Backup files stay only where you choose to save them and are never sent to or accessed by the developer. If you save a backup to iCloud Drive, a third-party cloud drive or another app through the system panel, that service handles it under its own privacy policy</li><li>Backup files are plain-text JSON and may contain prices and notes you recorded; please keep them safe</li></ul><h2>Contact us</h2><p>For any privacy-related question, please contact:</p><ul><li>Email: 280255027@qq.com</li><li>Developer: FangFang Deng</li></ul><h2>Policy updates</h2><p>If we make changes, we will update the "Last updated" date on this page and announce it on our website. The latest version is also available in the app under Help &amp; Feedback → Privacy Policy. Continued use of the app means you accept the updated policy.</p>',
     'footer.brand': 'Belong',
     'footer.rights': 'All rights reserved',
     'footer.made': 'Developer: FangFang Deng · Offline edition'
